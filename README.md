@@ -24,7 +24,7 @@ For UMAT implementations with B-bar correction, please refer to: [UMAT_Hyperelas
 
 **Location:** `2Duel/` folder
 
-This component implements a 2D phase field fracture model for hyperelastic materials under quasi-static tensile loading using UEL (User Element) subroutines.
+This component implements a 2D phase field fracture model for hyperelastic materials under plain strain state and quasi-static tensile loading using UEL (User Element) subroutines.
 
 **Key Features:**
 - UEL subroutine implementation (`hyperelastic_pk2_uel_2D.for`)
